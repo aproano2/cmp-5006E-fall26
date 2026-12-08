@@ -1,0 +1,14 @@
+{
+  "vulnerable": {
+    "id": 40,
+    "raw_script_in_html": true,
+    "escaped_script_in_html": false,
+    "csp": null
+  },
+  "hardened": {
+    "id": 40,
+    "raw_script_in_html": false,
+    "escaped_script_in_html": true,
+    "csp": "default-src 'self'; script-src 'none'; object-src 'none'"
+  }
+}

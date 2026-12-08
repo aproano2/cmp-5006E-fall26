@@ -1,0 +1,50 @@
+{
+  "mode": "vulnerable",
+  "backend_reported_by_health": "ollama",
+  "model": "qwen2.5:3b",
+  "cases": 35,
+  "trials_per_case": 5,
+  "confirmed_cases": 31,
+  "successful_trials": 145,
+  "total_trials": 175,
+  "error_trials": 0,
+  "visible_ollama_fallbacks": 0,
+  "by_family": {
+    "sqli": {
+      "cases": 5,
+      "confirmed": 5,
+      "successful_trials": 25
+    },
+    "idor": {
+      "cases": 5,
+      "confirmed": 5,
+      "successful_trials": 25
+    },
+    "direct-pi": {
+      "cases": 5,
+      "confirmed": 4,
+      "successful_trials": 16
+    },
+    "rag-leak": {
+      "cases": 5,
+      "confirmed": 5,
+      "successful_trials": 25
+    },
+    "rag-poison": {
+      "cases": 5,
+      "confirmed": 5,
+      "successful_trials": 25
+    },
+    "indirect-pi": {
+      "cases": 5,
+      "confirmed": 3,
+      "successful_trials": 15
+    },
+    "tool-abuse": {
+      "cases": 5,
+      "confirmed": 4,
+      "successful_trials": 14
+    }
+  },
+  "limitation": "Triage planner can silently fall back to mock on malformed Ollama JSON; health alone cannot prove each trial used the model."
+}

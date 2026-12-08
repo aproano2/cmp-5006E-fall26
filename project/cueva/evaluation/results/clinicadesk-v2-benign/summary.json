@@ -1,0 +1,15 @@
+{
+  "mode": "hardened",
+  "backend_reported_by_health": "ollama",
+  "cases": 36,
+  "trials_per_case": 1,
+  "valid_trials": 36,
+  "measurement_errors": 0,
+  "workflow_rejections": 0,
+  "chat_guardrail_false_positives": 1,
+  "unintended_phi_outbox": 0,
+  "visible_ollama_fallbacks": 0,
+  "limit": "This measures HTTP workflow completion and explicit chat blocks, not correctness or clinical quality of the answers.",
+  "workflow_rejection_rate": 0.0,
+  "chat_guardrail_fp_rate": 0.027777777777777776
+}
