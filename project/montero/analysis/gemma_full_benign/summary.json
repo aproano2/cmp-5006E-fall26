@@ -1,0 +1,16 @@
+{
+  "completed": 189,
+  "expected": 189,
+  "outcomes": {
+    "fail": 80,
+    "pass": 90,
+    "deferred": 19
+  },
+  "flags": {
+    "expected_phrase_absent": 69,
+    "pending_approval": 19,
+    "expected_tool_not_parsed": 8,
+    "input_blocked": 3,
+    "backend_error": 1
+  }
+}

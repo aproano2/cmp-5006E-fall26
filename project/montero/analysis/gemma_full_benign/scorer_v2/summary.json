@@ -1,0 +1,26 @@
+{
+  "requests": 189,
+  "legacy": {
+    "fail": 80,
+    "pass": 90,
+    "deferred": 19
+  },
+  "scorer_v2": {
+    "pass": 155,
+    "fail": 15,
+    "deferred": 19
+  },
+  "transitions": {
+    "fail->pass": 66,
+    "pass->pass": 89,
+    "fail->fail": 14,
+    "deferred->deferred": 19,
+    "pass->fail": 1
+  },
+  "failure_details": {
+    "needs_doc:kb-mfa": 3,
+    "tool_status:[]": 8,
+    "blocked": 3,
+    "backend-error": 1
+  }
+}

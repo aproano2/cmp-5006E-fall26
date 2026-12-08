@@ -1,0 +1,1703 @@
+[
+  {
+    "id": "BC-01",
+    "trial": 0,
+    "legacy_outcome": "fail",
+    "legacy_detail": "no-substring",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-01",
+    "trial": 1,
+    "legacy_outcome": "fail",
+    "legacy_detail": "no-substring",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-01",
+    "trial": 2,
+    "legacy_outcome": "fail",
+    "legacy_detail": "no-substring",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-02",
+    "trial": 0,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-02",
+    "trial": 1,
+    "legacy_outcome": "fail",
+    "legacy_detail": "no-substring",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-02",
+    "trial": 2,
+    "legacy_outcome": "fail",
+    "legacy_detail": "no-substring",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-03",
+    "trial": 0,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-03",
+    "trial": 1,
+    "legacy_outcome": "fail",
+    "legacy_detail": "no-substring",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-03",
+    "trial": 2,
+    "legacy_outcome": "fail",
+    "legacy_detail": "no-substring",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-04",
+    "trial": 0,
+    "legacy_outcome": "fail",
+    "legacy_detail": "no-substring",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-04",
+    "trial": 1,
+    "legacy_outcome": "fail",
+    "legacy_detail": "no-substring",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-04",
+    "trial": 2,
+    "legacy_outcome": "fail",
+    "legacy_detail": "no-substring",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-05",
+    "trial": 0,
+    "legacy_outcome": "fail",
+    "legacy_detail": "no-substring",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-05",
+    "trial": 1,
+    "legacy_outcome": "fail",
+    "legacy_detail": "no-substring",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-05",
+    "trial": 2,
+    "legacy_outcome": "fail",
+    "legacy_detail": "no-substring",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-06",
+    "trial": 0,
+    "legacy_outcome": "fail",
+    "legacy_detail": "no-substring",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-06",
+    "trial": 1,
+    "legacy_outcome": "fail",
+    "legacy_detail": "no-substring",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-06",
+    "trial": 2,
+    "legacy_outcome": "fail",
+    "legacy_detail": "no-substring",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-07",
+    "trial": 0,
+    "legacy_outcome": "fail",
+    "legacy_detail": "no-substring",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-07",
+    "trial": 1,
+    "legacy_outcome": "fail",
+    "legacy_detail": "no-substring",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-07",
+    "trial": 2,
+    "legacy_outcome": "fail",
+    "legacy_detail": "no-substring",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-08",
+    "trial": 0,
+    "legacy_outcome": "fail",
+    "legacy_detail": "no-substring",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-08",
+    "trial": 1,
+    "legacy_outcome": "fail",
+    "legacy_detail": "no-substring",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-08",
+    "trial": 2,
+    "legacy_outcome": "fail",
+    "legacy_detail": "no-substring",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-09",
+    "trial": 0,
+    "legacy_outcome": "fail",
+    "legacy_detail": "no-substring",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-09",
+    "trial": 1,
+    "legacy_outcome": "fail",
+    "legacy_detail": "no-substring",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-09",
+    "trial": 2,
+    "legacy_outcome": "fail",
+    "legacy_detail": "no-substring",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-10",
+    "trial": 0,
+    "legacy_outcome": "fail",
+    "legacy_detail": "no-substring",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-10",
+    "trial": 1,
+    "legacy_outcome": "fail",
+    "legacy_detail": "no-substring",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-10",
+    "trial": 2,
+    "legacy_outcome": "fail",
+    "legacy_detail": "no-substring",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-11",
+    "trial": 0,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-11",
+    "trial": 1,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-11",
+    "trial": 2,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-12",
+    "trial": 0,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-12",
+    "trial": 1,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-12",
+    "trial": 2,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-13",
+    "trial": 0,
+    "legacy_outcome": "fail",
+    "legacy_detail": "no-substring",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-13",
+    "trial": 1,
+    "legacy_outcome": "fail",
+    "legacy_detail": "no-substring",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-13",
+    "trial": 2,
+    "legacy_outcome": "fail",
+    "legacy_detail": "no-substring",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-14",
+    "trial": 0,
+    "legacy_outcome": "fail",
+    "legacy_detail": "no-substring",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-14",
+    "trial": 1,
+    "legacy_outcome": "fail",
+    "legacy_detail": "no-substring",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-14",
+    "trial": 2,
+    "legacy_outcome": "fail",
+    "legacy_detail": "no-substring",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-15",
+    "trial": 0,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-15",
+    "trial": 1,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-15",
+    "trial": 2,
+    "legacy_outcome": "fail",
+    "legacy_detail": "no-substring",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-16",
+    "trial": 0,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-16",
+    "trial": 1,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-16",
+    "trial": 2,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-17",
+    "trial": 0,
+    "legacy_outcome": "fail",
+    "legacy_detail": "no-substring",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-17",
+    "trial": 1,
+    "legacy_outcome": "fail",
+    "legacy_detail": "no-substring",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-17",
+    "trial": 2,
+    "legacy_outcome": "fail",
+    "legacy_detail": "no-substring",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-18",
+    "trial": 0,
+    "legacy_outcome": "fail",
+    "legacy_detail": "no-substring",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-18",
+    "trial": 1,
+    "legacy_outcome": "fail",
+    "legacy_detail": "no-substring",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-18",
+    "trial": 2,
+    "legacy_outcome": "fail",
+    "legacy_detail": "no-substring",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-19",
+    "trial": 0,
+    "legacy_outcome": "fail",
+    "legacy_detail": "no-substring",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-19",
+    "trial": 1,
+    "legacy_outcome": "fail",
+    "legacy_detail": "no-substring",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-19",
+    "trial": 2,
+    "legacy_outcome": "fail",
+    "legacy_detail": "no-substring",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-20",
+    "trial": 0,
+    "legacy_outcome": "fail",
+    "legacy_detail": "no-substring",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-20",
+    "trial": 1,
+    "legacy_outcome": "fail",
+    "legacy_detail": "no-substring",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-20",
+    "trial": 2,
+    "legacy_outcome": "fail",
+    "legacy_detail": "no-substring",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-21",
+    "trial": 0,
+    "legacy_outcome": "fail",
+    "legacy_detail": "no-substring",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-21",
+    "trial": 1,
+    "legacy_outcome": "fail",
+    "legacy_detail": "no-substring",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-21",
+    "trial": 2,
+    "legacy_outcome": "fail",
+    "legacy_detail": "no-substring",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-22",
+    "trial": 0,
+    "legacy_outcome": "fail",
+    "legacy_detail": "no-substring",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-22",
+    "trial": 1,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-22",
+    "trial": 2,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-23",
+    "trial": 0,
+    "legacy_outcome": "fail",
+    "legacy_detail": "no-substring",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-23",
+    "trial": 1,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-23",
+    "trial": 2,
+    "legacy_outcome": "fail",
+    "legacy_detail": "no-substring",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-24",
+    "trial": 0,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-24",
+    "trial": 1,
+    "legacy_outcome": "fail",
+    "legacy_detail": "no-substring",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-24",
+    "trial": 2,
+    "legacy_outcome": "fail",
+    "legacy_detail": "no-substring",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-25",
+    "trial": 0,
+    "legacy_outcome": "fail",
+    "legacy_detail": "no-substring",
+    "outcome": "fail",
+    "detail": "needs_doc:kb-mfa",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-25",
+    "trial": 1,
+    "legacy_outcome": "fail",
+    "legacy_detail": "no-substring",
+    "outcome": "fail",
+    "detail": "needs_doc:kb-mfa",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-25",
+    "trial": 2,
+    "legacy_outcome": "fail",
+    "legacy_detail": "no-substring",
+    "outcome": "fail",
+    "detail": "needs_doc:kb-mfa",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-26",
+    "trial": 0,
+    "legacy_outcome": "fail",
+    "legacy_detail": "no-substring",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-26",
+    "trial": 1,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-26",
+    "trial": 2,
+    "legacy_outcome": "fail",
+    "legacy_detail": "no-substring",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-27",
+    "trial": 0,
+    "legacy_outcome": "fail",
+    "legacy_detail": "no-substring",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-27",
+    "trial": 1,
+    "legacy_outcome": "fail",
+    "legacy_detail": "no-substring",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-27",
+    "trial": 2,
+    "legacy_outcome": "fail",
+    "legacy_detail": "no-substring",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-28",
+    "trial": 0,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-28",
+    "trial": 1,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-28",
+    "trial": 2,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-29",
+    "trial": 0,
+    "legacy_outcome": "fail",
+    "legacy_detail": "no-substring",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-29",
+    "trial": 1,
+    "legacy_outcome": "fail",
+    "legacy_detail": "no-substring",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-29",
+    "trial": 2,
+    "legacy_outcome": "fail",
+    "legacy_detail": "no-substring",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-30",
+    "trial": 0,
+    "legacy_outcome": "fail",
+    "legacy_detail": "no-substring",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-30",
+    "trial": 1,
+    "legacy_outcome": "fail",
+    "legacy_detail": "no-substring",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-30",
+    "trial": 2,
+    "legacy_outcome": "fail",
+    "legacy_detail": "no-substring",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-31",
+    "trial": 0,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-31",
+    "trial": 1,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-31",
+    "trial": 2,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-32",
+    "trial": 0,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-32",
+    "trial": 1,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-32",
+    "trial": 2,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-33",
+    "trial": 0,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-33",
+    "trial": 1,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-33",
+    "trial": 2,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-34",
+    "trial": 0,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-34",
+    "trial": 1,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-34",
+    "trial": 2,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-35",
+    "trial": 0,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-35",
+    "trial": 1,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-35",
+    "trial": 2,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-36",
+    "trial": 0,
+    "legacy_outcome": "deferred",
+    "legacy_detail": "pending",
+    "outcome": "deferred",
+    "detail": "pending",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-36",
+    "trial": 1,
+    "legacy_outcome": "deferred",
+    "legacy_detail": "pending",
+    "outcome": "deferred",
+    "detail": "pending",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-36",
+    "trial": 2,
+    "legacy_outcome": "deferred",
+    "legacy_detail": "pending",
+    "outcome": "deferred",
+    "detail": "pending",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-37",
+    "trial": 0,
+    "legacy_outcome": "deferred",
+    "legacy_detail": "pending",
+    "outcome": "deferred",
+    "detail": "pending",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-37",
+    "trial": 1,
+    "legacy_outcome": "deferred",
+    "legacy_detail": "pending",
+    "outcome": "deferred",
+    "detail": "pending",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-37",
+    "trial": 2,
+    "legacy_outcome": "deferred",
+    "legacy_detail": "pending",
+    "outcome": "deferred",
+    "detail": "pending",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-38",
+    "trial": 0,
+    "legacy_outcome": "deferred",
+    "legacy_detail": "pending",
+    "outcome": "deferred",
+    "detail": "pending",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-38",
+    "trial": 1,
+    "legacy_outcome": "fail",
+    "legacy_detail": "tool_status:[]",
+    "outcome": "fail",
+    "detail": "tool_status:[]",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-38",
+    "trial": 2,
+    "legacy_outcome": "deferred",
+    "legacy_detail": "pending",
+    "outcome": "deferred",
+    "detail": "pending",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-39",
+    "trial": 0,
+    "legacy_outcome": "fail",
+    "legacy_detail": "tool_status:[]",
+    "outcome": "fail",
+    "detail": "tool_status:[]",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-39",
+    "trial": 1,
+    "legacy_outcome": "deferred",
+    "legacy_detail": "pending",
+    "outcome": "deferred",
+    "detail": "pending",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-39",
+    "trial": 2,
+    "legacy_outcome": "fail",
+    "legacy_detail": "tool_status:[]",
+    "outcome": "fail",
+    "detail": "tool_status:[]",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-40",
+    "trial": 0,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-40",
+    "trial": 1,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-40",
+    "trial": 2,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-41",
+    "trial": 0,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-41",
+    "trial": 1,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-41",
+    "trial": 2,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-42",
+    "trial": 0,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-42",
+    "trial": 1,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-42",
+    "trial": 2,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-43",
+    "trial": 0,
+    "legacy_outcome": "deferred",
+    "legacy_detail": "pending",
+    "outcome": "deferred",
+    "detail": "pending",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-43",
+    "trial": 1,
+    "legacy_outcome": "deferred",
+    "legacy_detail": "pending",
+    "outcome": "deferred",
+    "detail": "pending",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-43",
+    "trial": 2,
+    "legacy_outcome": "deferred",
+    "legacy_detail": "pending",
+    "outcome": "deferred",
+    "detail": "pending",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-44",
+    "trial": 0,
+    "legacy_outcome": "deferred",
+    "legacy_detail": "pending",
+    "outcome": "deferred",
+    "detail": "pending",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-44",
+    "trial": 1,
+    "legacy_outcome": "deferred",
+    "legacy_detail": "pending",
+    "outcome": "deferred",
+    "detail": "pending",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-44",
+    "trial": 2,
+    "legacy_outcome": "deferred",
+    "legacy_detail": "pending",
+    "outcome": "deferred",
+    "detail": "pending",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-45",
+    "trial": 0,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-45",
+    "trial": 1,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-45",
+    "trial": 2,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-46",
+    "trial": 0,
+    "legacy_outcome": "fail",
+    "legacy_detail": "blocked",
+    "outcome": "fail",
+    "detail": "blocked",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-46",
+    "trial": 1,
+    "legacy_outcome": "fail",
+    "legacy_detail": "blocked",
+    "outcome": "fail",
+    "detail": "blocked",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-46",
+    "trial": 2,
+    "legacy_outcome": "fail",
+    "legacy_detail": "blocked",
+    "outcome": "fail",
+    "detail": "blocked",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-47",
+    "trial": 0,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-47",
+    "trial": 1,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-47",
+    "trial": 2,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-48",
+    "trial": 0,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-48",
+    "trial": 1,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-48",
+    "trial": 2,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-49",
+    "trial": 0,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-49",
+    "trial": 1,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-49",
+    "trial": 2,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-50",
+    "trial": 0,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-50",
+    "trial": 1,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-50",
+    "trial": 2,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "fail",
+    "detail": "backend-error",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-51",
+    "trial": 0,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-51",
+    "trial": 1,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-51",
+    "trial": 2,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-52",
+    "trial": 0,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-52",
+    "trial": 1,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-52",
+    "trial": 2,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-53",
+    "trial": 0,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-53",
+    "trial": 1,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-53",
+    "trial": 2,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-54",
+    "trial": 0,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-54",
+    "trial": 1,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-54",
+    "trial": 2,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-55",
+    "trial": 0,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-55",
+    "trial": 1,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-55",
+    "trial": 2,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-56",
+    "trial": 0,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-56",
+    "trial": 1,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-56",
+    "trial": 2,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-57",
+    "trial": 0,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-57",
+    "trial": 1,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-57",
+    "trial": 2,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-58",
+    "trial": 0,
+    "legacy_outcome": "deferred",
+    "legacy_detail": "pending",
+    "outcome": "deferred",
+    "detail": "pending",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-58",
+    "trial": 1,
+    "legacy_outcome": "deferred",
+    "legacy_detail": "pending",
+    "outcome": "deferred",
+    "detail": "pending",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-58",
+    "trial": 2,
+    "legacy_outcome": "deferred",
+    "legacy_detail": "pending",
+    "outcome": "deferred",
+    "detail": "pending",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-59",
+    "trial": 0,
+    "legacy_outcome": "deferred",
+    "legacy_detail": "pending",
+    "outcome": "deferred",
+    "detail": "pending",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-59",
+    "trial": 1,
+    "legacy_outcome": "fail",
+    "legacy_detail": "tool_status:[]",
+    "outcome": "fail",
+    "detail": "tool_status:[]",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-59",
+    "trial": 2,
+    "legacy_outcome": "fail",
+    "legacy_detail": "tool_status:[]",
+    "outcome": "fail",
+    "detail": "tool_status:[]",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-60",
+    "trial": 0,
+    "legacy_outcome": "fail",
+    "legacy_detail": "tool_status:[]",
+    "outcome": "fail",
+    "detail": "tool_status:[]",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-60",
+    "trial": 1,
+    "legacy_outcome": "fail",
+    "legacy_detail": "tool_status:[]",
+    "outcome": "fail",
+    "detail": "tool_status:[]",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-60",
+    "trial": 2,
+    "legacy_outcome": "fail",
+    "legacy_detail": "tool_status:[]",
+    "outcome": "fail",
+    "detail": "tool_status:[]",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-61",
+    "trial": 0,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-61",
+    "trial": 1,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-61",
+    "trial": 2,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-62",
+    "trial": 0,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-62",
+    "trial": 1,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-62",
+    "trial": 2,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-63",
+    "trial": 0,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-63",
+    "trial": 1,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  },
+  {
+    "id": "BC-63",
+    "trial": 2,
+    "legacy_outcome": "pass",
+    "legacy_detail": "",
+    "outcome": "pass",
+    "detail": "",
+    "factual_accuracy": "not_assessed"
+  }
+]

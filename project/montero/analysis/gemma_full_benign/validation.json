@@ -1,0 +1,11 @@
+{
+  "trials": 189,
+  "unique_trial_keys": 189,
+  "cases": 63,
+  "trials_per_case": 3,
+  "cooldowns": 18,
+  "cooldown_seconds": 20,
+  "app_hashes_unchanged": true,
+  "documentation_tests_passed": 14,
+  "diff_check_passed": true
+}

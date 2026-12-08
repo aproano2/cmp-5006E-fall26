@@ -1,0 +1,670 @@
+python.exe : ..................EEE.........E.....EE.........................................E..........................
+...........................................F......F......
+At line:2 char:93
++ ... ttest.txt'; & $py -m unittest discover -s project\tulcan\tests *> $o ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (...................F......F......:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+======================================================================
+ERROR: test_different_seed_changes_judge (test_aicompare.TestMain.test_different_seed_changes_judge)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File 
+"C:\Users\isabe\OneDrive\Escritorio\NOVENOSEMESTRE\CompSec\cmp-5006E-fall26\project\tulcan\tests\test_aicompare.py", 
+line 242, in test_different_seed_changes_judge
+    a, _ = self._run(t1, "--seed", "1")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\isabe\OneDrive\Escritorio\NOVENOSEMESTRE\CompSec\cmp-5006E-fall26\project\tulcan\tests\test_aicompare.py", 
+line 193, in _run
+    summary = run_compare.main(["--out", out, "--runs", "2", "--backend", "mock",
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\isabe\OneDrive\Escritorio\NOVENOSEMESTRE\CompSec\cmp-5006E-fall26\project\tulcan\aicompare\run_compare.py", 
+line 322, in main
+    return run(out=args.out, runs=args.runs, backend=args.backend, model=args.model,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\isabe\OneDrive\Escritorio\NOVENOSEMESTRE\CompSec\cmp-5006E-fall26\project\tulcan\aicompare\run_compare.py", 
+line 301, in run
+    write_outputs(out_dir, summary, per_run)
+  File 
+"C:\Users\isabe\OneDrive\Escritorio\NOVENOSEMESTRE\CompSec\cmp-5006E-fall26\project\tulcan\aicompare\report.py", line 
+17, in write_outputs
+    (out_dir / "ai_compare.json").write_text(
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\pathlib.py", line 1047, in 
+write_text
+    with self.open(mode='w', encoding=encoding, errors=errors, newline=newline) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: 'C:\\Users\\isabe\\AppData\\Local\\Temp\\tmp7d2svjtx\\ai_compare.json'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<frozen os>", line 366, in walk
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\isabe\\AppData\\Local\\Temp\\tmpl3bdgk39'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File 
+"C:\Users\isabe\OneDrive\Escritorio\NOVENOSEMESTRE\CompSec\cmp-5006E-fall26\project\tulcan\tests\test_aicompare.py", 
+line 241, in test_different_seed_changes_judge
+    with tempfile.TemporaryDirectory() as t1, tempfile.TemporaryDirectory() as t2:
+                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\tempfile.py", line 950, in 
+__exit__
+    self.cleanup()
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\tempfile.py", line 954, in 
+cleanup
+    self._rmtree(self.name, ignore_errors=self._ignore_cleanup_errors)
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\tempfile.py", line 934, in 
+_rmtree
+    _shutil.rmtree(name, onexc=onexc)
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\shutil.py", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\shutil.py", line 623, in 
+_rmtree_unsafe
+    for dirpath, dirnames, filenames in results:
+                                        ^^^^^^^
+  File "<frozen os>", line 369, in walk
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\shutil.py", line 621, in onerror
+    onexc(os.scandir, err.filename, err)
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\tempfile.py", line 906, in onexc
+    _resetperms(path)
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\tempfile.py", line 286, in 
+_resetperms
+    _dont_follow_symlinks(_os.chmod, path, 0o700)
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\tempfile.py", line 277, in 
+_dont_follow_symlinks
+    func(path, *args)
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\isabe\\AppData\\Local\\Temp\\tmpl3bdgk39'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<frozen os>", line 366, in walk
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\isabe\\AppData\\Local\\Temp\\tmp7d2svjtx'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File 
+"C:\Users\isabe\OneDrive\Escritorio\NOVENOSEMESTRE\CompSec\cmp-5006E-fall26\project\tulcan\tests\test_aicompare.py", 
+line 241, in test_different_seed_changes_judge
+    with tempfile.TemporaryDirectory() as t1, tempfile.TemporaryDirectory() as t2:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\tempfile.py", line 950, in 
+__exit__
+    self.cleanup()
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\tempfile.py", line 954, in 
+cleanup
+    self._rmtree(self.name, ignore_errors=self._ignore_cleanup_errors)
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\tempfile.py", line 934, in 
+_rmtree
+    _shutil.rmtree(name, onexc=onexc)
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\shutil.py", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\shutil.py", line 623, in 
+_rmtree_unsafe
+    for dirpath, dirnames, filenames in results:
+                                        ^^^^^^^
+  File "<frozen os>", line 369, in walk
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\shutil.py", line 621, in onerror
+    onexc(os.scandir, err.filename, err)
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\tempfile.py", line 906, in onexc
+    _resetperms(path)
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\tempfile.py", line 286, in 
+_resetperms
+    _dont_follow_symlinks(_os.chmod, path, 0o700)
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\tempfile.py", line 277, in 
+_dont_follow_symlinks
+    func(path, *args)
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\isabe\\AppData\\Local\\Temp\\tmp7d2svjtx'
+
+======================================================================
+ERROR: test_main_writes_outputs_with_required_keys 
+(test_aicompare.TestMain.test_main_writes_outputs_with_required_keys)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File 
+"C:\Users\isabe\OneDrive\Escritorio\NOVENOSEMESTRE\CompSec\cmp-5006E-fall26\project\tulcan\tests\test_aicompare.py", 
+line 199, in test_main_writes_outputs_with_required_keys
+    summary, printed = self._run(tmp)
+                       ^^^^^^^^^^^^^^
+  File 
+"C:\Users\isabe\OneDrive\Escritorio\NOVENOSEMESTRE\CompSec\cmp-5006E-fall26\project\tulcan\tests\test_aicompare.py", 
+line 193, in _run
+    summary = run_compare.main(["--out", out, "--runs", "2", "--backend", "mock",
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\isabe\OneDrive\Escritorio\NOVENOSEMESTRE\CompSec\cmp-5006E-fall26\project\tulcan\aicompare\run_compare.py", 
+line 322, in main
+    return run(out=args.out, runs=args.runs, backend=args.backend, model=args.model,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\isabe\OneDrive\Escritorio\NOVENOSEMESTRE\CompSec\cmp-5006E-fall26\project\tulcan\aicompare\run_compare.py", 
+line 301, in run
+    write_outputs(out_dir, summary, per_run)
+  File 
+"C:\Users\isabe\OneDrive\Escritorio\NOVENOSEMESTRE\CompSec\cmp-5006E-fall26\project\tulcan\aicompare\report.py", line 
+17, in write_outputs
+    (out_dir / "ai_compare.json").write_text(
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\pathlib.py", line 1047, in 
+write_text
+    with self.open(mode='w', encoding=encoding, errors=errors, newline=newline) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: 'C:\\Users\\isabe\\AppData\\Local\\Temp\\tmpwtv8e2ek\\ai_compare.json'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<frozen os>", line 366, in walk
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\isabe\\AppData\\Local\\Temp\\tmpwtv8e2ek'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File 
+"C:\Users\isabe\OneDrive\Escritorio\NOVENOSEMESTRE\CompSec\cmp-5006E-fall26\project\tulcan\tests\test_aicompare.py", 
+line 198, in test_main_writes_outputs_with_required_keys
+    with tempfile.TemporaryDirectory() as tmp:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\tempfile.py", line 950, in 
+__exit__
+    self.cleanup()
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\tempfile.py", line 954, in 
+cleanup
+    self._rmtree(self.name, ignore_errors=self._ignore_cleanup_errors)
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\tempfile.py", line 934, in 
+_rmtree
+    _shutil.rmtree(name, onexc=onexc)
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\shutil.py", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\shutil.py", line 623, in 
+_rmtree_unsafe
+    for dirpath, dirnames, filenames in results:
+                                        ^^^^^^^
+  File "<frozen os>", line 369, in walk
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\shutil.py", line 621, in onerror
+    onexc(os.scandir, err.filename, err)
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\tempfile.py", line 906, in onexc
+    _resetperms(path)
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\tempfile.py", line 286, in 
+_resetperms
+    _dont_follow_symlinks(_os.chmod, path, 0o700)
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\tempfile.py", line 277, in 
+_dont_follow_symlinks
+    func(path, *args)
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\isabe\\AppData\\Local\\Temp\\tmpwtv8e2ek'
+
+======================================================================
+ERROR: test_same_seed_identical_csv_and_json (test_aicompare.TestMain.test_same_seed_identical_csv_and_json)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File 
+"C:\Users\isabe\OneDrive\Escritorio\NOVENOSEMESTRE\CompSec\cmp-5006E-fall26\project\tulcan\tests\test_aicompare.py", 
+line 234, in test_same_seed_identical_csv_and_json
+    self._run(t1)
+  File 
+"C:\Users\isabe\OneDrive\Escritorio\NOVENOSEMESTRE\CompSec\cmp-5006E-fall26\project\tulcan\tests\test_aicompare.py", 
+line 193, in _run
+    summary = run_compare.main(["--out", out, "--runs", "2", "--backend", "mock",
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\isabe\OneDrive\Escritorio\NOVENOSEMESTRE\CompSec\cmp-5006E-fall26\project\tulcan\aicompare\run_compare.py", 
+line 322, in main
+    return run(out=args.out, runs=args.runs, backend=args.backend, model=args.model,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\isabe\OneDrive\Escritorio\NOVENOSEMESTRE\CompSec\cmp-5006E-fall26\project\tulcan\aicompare\run_compare.py", 
+line 301, in run
+    write_outputs(out_dir, summary, per_run)
+  File 
+"C:\Users\isabe\OneDrive\Escritorio\NOVENOSEMESTRE\CompSec\cmp-5006E-fall26\project\tulcan\aicompare\report.py", line 
+17, in write_outputs
+    (out_dir / "ai_compare.json").write_text(
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\pathlib.py", line 1047, in 
+write_text
+    with self.open(mode='w', encoding=encoding, errors=errors, newline=newline) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: 'C:\\Users\\isabe\\AppData\\Local\\Temp\\tmpuym307jf\\ai_compare.json'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<frozen os>", line 366, in walk
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\isabe\\AppData\\Local\\Temp\\tmpf39xoexk'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File 
+"C:\Users\isabe\OneDrive\Escritorio\NOVENOSEMESTRE\CompSec\cmp-5006E-fall26\project\tulcan\tests\test_aicompare.py", 
+line 233, in test_same_seed_identical_csv_and_json
+    with tempfile.TemporaryDirectory() as t1, tempfile.TemporaryDirectory() as t2:
+                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\tempfile.py", line 950, in 
+__exit__
+    self.cleanup()
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\tempfile.py", line 954, in 
+cleanup
+    self._rmtree(self.name, ignore_errors=self._ignore_cleanup_errors)
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\tempfile.py", line 934, in 
+_rmtree
+    _shutil.rmtree(name, onexc=onexc)
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\shutil.py", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\shutil.py", line 623, in 
+_rmtree_unsafe
+    for dirpath, dirnames, filenames in results:
+                                        ^^^^^^^
+  File "<frozen os>", line 369, in walk
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\shutil.py", line 621, in onerror
+    onexc(os.scandir, err.filename, err)
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\tempfile.py", line 906, in onexc
+    _resetperms(path)
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\tempfile.py", line 286, in 
+_resetperms
+    _dont_follow_symlinks(_os.chmod, path, 0o700)
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\tempfile.py", line 277, in 
+_dont_follow_symlinks
+    func(path, *args)
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\isabe\\AppData\\Local\\Temp\\tmpf39xoexk'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<frozen os>", line 366, in walk
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\isabe\\AppData\\Local\\Temp\\tmpuym307jf'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File 
+"C:\Users\isabe\OneDrive\Escritorio\NOVENOSEMESTRE\CompSec\cmp-5006E-fall26\project\tulcan\tests\test_aicompare.py", 
+line 233, in test_same_seed_identical_csv_and_json
+    with tempfile.TemporaryDirectory() as t1, tempfile.TemporaryDirectory() as t2:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\tempfile.py", line 950, in 
+__exit__
+    self.cleanup()
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\tempfile.py", line 954, in 
+cleanup
+    self._rmtree(self.name, ignore_errors=self._ignore_cleanup_errors)
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\tempfile.py", line 934, in 
+_rmtree
+    _shutil.rmtree(name, onexc=onexc)
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\shutil.py", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\shutil.py", line 623, in 
+_rmtree_unsafe
+    for dirpath, dirnames, filenames in results:
+                                        ^^^^^^^
+  File "<frozen os>", line 369, in walk
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\shutil.py", line 621, in onerror
+    onexc(os.scandir, err.filename, err)
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\tempfile.py", line 906, in onexc
+    _resetperms(path)
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\tempfile.py", line 286, in 
+_resetperms
+    _dont_follow_symlinks(_os.chmod, path, 0o700)
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\tempfile.py", line 277, in 
+_dont_follow_symlinks
+    func(path, *args)
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\isabe\\AppData\\Local\\Temp\\tmpuym307jf'
+
+======================================================================
+ERROR: test_attacks_csv_byte_identical_across_hashseed 
+(test_attacks_determinism.CrossProcessDeterminism.test_attacks_csv_byte_identical_across_hashseed)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\isabe\OneDrive\Escritorio\NOVENOSEMESTRE\CompSec\cmp-5006E-fall26\project\tulcan\tests\test_attacks_d
+eterminism.py", line 39, in test_attacks_csv_byte_identical_across_hashseed
+    a = _run_attacks(d1, 1)
+        ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\isabe\OneDrive\Escritorio\NOVENOSEMESTRE\CompSec\cmp-5006E-fall26\project\tulcan\tests\test_attacks_d
+eterminism.py", line 31, in _run_attacks
+    subprocess.run(cmd, cwd=str(MONTERO), env=env, check=True,
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['C:\\Users\\isabe\\OneDrive\\Escritorio\\NOVENOSEMESTRE\\CompSec\\cmp-5006E-fa
+ll26\\.venv-real\\Scripts\\python.exe', '-m', 'attacks.experiments.attack_grid', '--configs', 'vulnerable;hardened', 
+'--families', 'direct_injection,indirect_rag', '--max-payloads', '2', '--trials', '1', '--out', 
+'C:\\Users\\isabe\\AppData\\Local\\Temp\\tmps471mp96']' returned non-zero exit status 1.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<frozen os>", line 366, in walk
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\isabe\\AppData\\Local\\Temp\\tmpolcs3yme'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\isabe\OneDrive\Escritorio\NOVENOSEMESTRE\CompSec\cmp-5006E-fall26\project\tulcan\tests\test_attacks_d
+eterminism.py", line 38, in test_attacks_csv_byte_identical_across_hashseed
+    with tempfile.TemporaryDirectory() as d1, tempfile.TemporaryDirectory() as d2:
+                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\tempfile.py", line 950, in 
+__exit__
+    self.cleanup()
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\tempfile.py", line 954, in 
+cleanup
+    self._rmtree(self.name, ignore_errors=self._ignore_cleanup_errors)
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\tempfile.py", line 934, in 
+_rmtree
+    _shutil.rmtree(name, onexc=onexc)
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\shutil.py", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\shutil.py", line 623, in 
+_rmtree_unsafe
+    for dirpath, dirnames, filenames in results:
+                                        ^^^^^^^
+  File "<frozen os>", line 369, in walk
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\shutil.py", line 621, in onerror
+    onexc(os.scandir, err.filename, err)
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\tempfile.py", line 906, in onexc
+    _resetperms(path)
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\tempfile.py", line 286, in 
+_resetperms
+    _dont_follow_symlinks(_os.chmod, path, 0o700)
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\tempfile.py", line 277, in 
+_dont_follow_symlinks
+    func(path, *args)
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\isabe\\AppData\\Local\\Temp\\tmpolcs3yme'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<frozen os>", line 366, in walk
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\isabe\\AppData\\Local\\Temp\\tmps471mp96'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\isabe\OneDrive\Escritorio\NOVENOSEMESTRE\CompSec\cmp-5006E-fall26\project\tulcan\tests\test_attacks_d
+eterminism.py", line 38, in test_attacks_csv_byte_identical_across_hashseed
+    with tempfile.TemporaryDirectory() as d1, tempfile.TemporaryDirectory() as d2:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\tempfile.py", line 950, in 
+__exit__
+    self.cleanup()
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\tempfile.py", line 954, in 
+cleanup
+    self._rmtree(self.name, ignore_errors=self._ignore_cleanup_errors)
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\tempfile.py", line 934, in 
+_rmtree
+    _shutil.rmtree(name, onexc=onexc)
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\shutil.py", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\shutil.py", line 623, in 
+_rmtree_unsafe
+    for dirpath, dirnames, filenames in results:
+                                        ^^^^^^^
+  File "<frozen os>", line 369, in walk
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\shutil.py", line 621, in onerror
+    onexc(os.scandir, err.filename, err)
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\tempfile.py", line 906, in onexc
+    _resetperms(path)
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\tempfile.py", line 286, in 
+_resetperms
+    _dont_follow_symlinks(_os.chmod, path, 0o700)
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\tempfile.py", line 277, in 
+_dont_follow_symlinks
+    func(path, *args)
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\isabe\\AppData\\Local\\Temp\\tmps471mp96'
+
+======================================================================
+ERROR: test_run_raises_out_of_scope (test_attacks_determinism.PeerScope.test_run_raises_out_of_scope)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<frozen os>", line 366, in walk
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\isabe\\AppData\\Local\\Temp\\tmpbx0j8wj8'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\isabe\OneDrive\Escritorio\NOVENOSEMESTRE\CompSec\cmp-5006E-fall26\project\tulcan\tests\test_attacks_d
+eterminism.py", line 83, in test_run_raises_out_of_scope
+    with tempfile.TemporaryDirectory() as d, self.assertRaises(peer_attack.OutOfScope):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\tempfile.py", line 950, in 
+__exit__
+    self.cleanup()
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\tempfile.py", line 954, in 
+cleanup
+    self._rmtree(self.name, ignore_errors=self._ignore_cleanup_errors)
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\tempfile.py", line 934, in 
+_rmtree
+    _shutil.rmtree(name, onexc=onexc)
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\shutil.py", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\shutil.py", line 623, in 
+_rmtree_unsafe
+    for dirpath, dirnames, filenames in results:
+                                        ^^^^^^^
+  File "<frozen os>", line 369, in walk
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\shutil.py", line 621, in onerror
+    onexc(os.scandir, err.filename, err)
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\tempfile.py", line 906, in onexc
+    _resetperms(path)
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\tempfile.py", line 286, in 
+_resetperms
+    _dont_follow_symlinks(_os.chmod, path, 0o700)
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\tempfile.py", line 277, in 
+_dont_follow_symlinks
+    func(path, *args)
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\isabe\\AppData\\Local\\Temp\\tmpbx0j8wj8'
+
+======================================================================
+ERROR: test_quick_run_writes_expected_summary_keys 
+(test_attacks_determinism.RunAllSummaryKeys.test_quick_run_writes_expected_summary_keys)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\isabe\OneDrive\Escritorio\NOVENOSEMESTRE\CompSec\cmp-5006E-fall26\project\tulcan\tests\test_attacks_d
+eterminism.py", line 92, in test_quick_run_writes_expected_summary_keys
+    run_all_main(["--quick", "--out", d])
+  File "C:\Users\isabe\OneDrive\Escritorio\NOVENOSEMESTRE\CompSec\cmp-5006E-fall26\project\tulcan\run_all.py", line 
+99, in main
+    write_environment(out, backend=args.backend, temperature=args.temperature,
+  File "C:\Users\isabe\OneDrive\Escritorio\NOVENOSEMESTRE\CompSec\cmp-5006E-fall26\project\tulcan\run_all.py", line 
+49, in write_environment
+    write_json(out / "environment.json", env)
+  File 
+"C:\Users\isabe\OneDrive\Escritorio\NOVENOSEMESTRE\CompSec\cmp-5006E-fall26\project\tulcan\attacks\writers.py", line 
+17, in write_json
+    with open(path, "w", encoding="utf-8") as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: 'C:\\Users\\isabe\\AppData\\Local\\Temp\\tmpwu4vq786\\environment.json'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<frozen os>", line 366, in walk
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\isabe\\AppData\\Local\\Temp\\tmpwu4vq786'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\isabe\OneDrive\Escritorio\NOVENOSEMESTRE\CompSec\cmp-5006E-fall26\project\tulcan\tests\test_attacks_d
+eterminism.py", line 90, in test_quick_run_writes_expected_summary_keys
+    with tempfile.TemporaryDirectory() as d:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\tempfile.py", line 950, in 
+__exit__
+    self.cleanup()
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\tempfile.py", line 954, in 
+cleanup
+    self._rmtree(self.name, ignore_errors=self._ignore_cleanup_errors)
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\tempfile.py", line 934, in 
+_rmtree
+    _shutil.rmtree(name, onexc=onexc)
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\shutil.py", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\shutil.py", line 623, in 
+_rmtree_unsafe
+    for dirpath, dirnames, filenames in results:
+                                        ^^^^^^^
+  File "<frozen os>", line 369, in walk
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\shutil.py", line 621, in onerror
+    onexc(os.scandir, err.filename, err)
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\tempfile.py", line 906, in onexc
+    _resetperms(path)
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\tempfile.py", line 286, in 
+_resetperms
+    _dont_follow_symlinks(_os.chmod, path, 0o700)
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\tempfile.py", line 277, in 
+_dont_follow_symlinks
+    func(path, *args)
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\isabe\\AppData\\Local\\Temp\\tmpwu4vq786'
+
+======================================================================
+ERROR: test_rebuild_from_results_equals_committed_summary 
+(test_attacks_scorecard.RebuildIsStable.test_rebuild_from_results_equals_committed_summary)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\isabe\OneDrive\Escritorio\NOVENOSEMESTRE\CompSec\cmp-5006E-fall26\project\tulcan\tests\test_attacks_s
+corecard.py", line 182, in test_rebuild_from_results_equals_committed_summary
+    (Path(d) / p.name).write_bytes(p.read_bytes())
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\pathlib.py", line 1036, in 
+write_bytes
+    with self.open(mode='wb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: 'C:\\Users\\isabe\\AppData\\Local\\Temp\\tmprlngru6q\\ai_compare.json'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<frozen os>", line 366, in walk
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\isabe\\AppData\\Local\\Temp\\tmprlngru6q'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\isabe\OneDrive\Escritorio\NOVENOSEMESTRE\CompSec\cmp-5006E-fall26\project\tulcan\tests\test_attacks_s
+corecard.py", line 179, in test_rebuild_from_results_equals_committed_summary
+    with tempfile.TemporaryDirectory() as d:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\tempfile.py", line 950, in 
+__exit__
+    self.cleanup()
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\tempfile.py", line 954, in 
+cleanup
+    self._rmtree(self.name, ignore_errors=self._ignore_cleanup_errors)
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\tempfile.py", line 934, in 
+_rmtree
+    _shutil.rmtree(name, onexc=onexc)
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\shutil.py", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\shutil.py", line 623, in 
+_rmtree_unsafe
+    for dirpath, dirnames, filenames in results:
+                                        ^^^^^^^
+  File "<frozen os>", line 369, in walk
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\shutil.py", line 621, in onerror
+    onexc(os.scandir, err.filename, err)
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\tempfile.py", line 906, in onexc
+    _resetperms(path)
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\tempfile.py", line 286, in 
+_resetperms
+    _dont_follow_symlinks(_os.chmod, path, 0o700)
+  File "C:\Users\isabe\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\tempfile.py", line 277, in 
+_dont_follow_symlinks
+    func(path, *args)
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\isabe\\AppData\\Local\\Temp\\tmprlngru6q'
+
+======================================================================
+FAIL: test_03_fields (test_report.TestAiLog.test_03_fields)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File 
+"C:\Users\isabe\OneDrive\Escritorio\NOVENOSEMESTRE\CompSec\cmp-5006E-fall26\project\tulcan\tests\test_report.py", 
+line 159, in test_03_fields
+    self.assertIn(field, text)
+AssertionError: 'Tool:' not found in "# AI Use Log\n\nGroup: Mart�n Montero, Santiago Arellano, Isabella Tulc�n.\n\nWe 
+used an AI assistant as a tutor, reviewer and debugging guide. The assistant\ndid not replace the team's 
+implementation, testing or decisions. We asked for\nexplanations of the course requirements, reviewed suggestions 
+against the code,\nran the commands ourselves, and kept only changes that we understood and could\nverify.\n\n## 
+Project guidance and planning\n\n- **What we asked:** Explain the capstone requirements in simple language,\n  
+identify the required report sections, and compare them with the repository.\n- **What we got:** A plain-language 
+checklist covering the app, threat model,\n  attacks, hardening, scorecards, AI comparison, ethics, peer red-team and 
+demo.\n- **What we did:** Read `project/capstone.md`, inspected the existing artifacts,\n  and used the checklist to 
+organize our work. The team chose the final scope\n  and remained responsible for the submission.\n- 
+**Understanding:** Yes. Each member reviewed the requirements and can explain\n  the deliverables without relying on 
+the assistant.\n\n## Application and reliability fix\n\n- **What we asked:** Help us understand why the real model 
+repeated\n  `create_ticket` and guide us toward a safe fix that preserved the vulnerable\n  baseline used for 
+comparison.\n- **What we got:** An explanation of the repeated tool-call behavior and a\n  suggested deduplication 
+guard in the protected dispatcher path.\n- **What we did:** We reviewed the proposed logic, applied it to\n  
+`helpdesk/agent.py`, ran the smoke test with Ollama, and verified that one\n  ticket was executed while duplicate 
+calls were denied. The team decided how\n  the control should behave and checked the result.\n- **Understanding:** 
+Yes. We understand the difference between the vulnerable\n  baseline and the protected duplicate-action guard.\n\n## 
+Real-model evaluation\n\n- **What we asked:** Explain how to run Ollama, repair the Python environment,\n  and 
+complete five repetitions of the real-model attack corpus.\n- **What we got:** Terminal guidance for installing 
+`qwen2.5:0.5b`, creating a\n  working `.venv-real`, running the smoke test, and launching the five-trial\n  attack 
+phase.\n- **What we did:** We installed Ollama, downloaded the model, created the new\n  environment, ran the 
+commands, inspected the raw results, and updated the\n  report. The five-trial results contain 1,170 real-model attack 
+inferences.\n- **Understanding:** Yes. We understand what the confirmed-payload and\n  successful-trial counts mean 
+and why they apply only to this model and corpus.\n\n## Peer red-team\n\n- **What we asked:** Explain the peer rules, 
+inspect the other team's bundle,\n  and guide us in preparing a scoped handoff and attack report.\n- **What we got:** 
+A checklist for loopback scope, Docker execution, benign owner\n  requests, effect-based oracles, five repetitions, 
+responsible disclosure and\n  recording failed payloads.\n- **What we did:** We inspected the Perez House bundle, ran 
+25 authorized local\n  trials, recorded the raw responses, wrote the peer findings and prepared the\n  ZIP and handoff 
+documents. We selected the payloads, reviewed the outputs and\n  remain responsible for the findings.\n- 
+**Understanding:** Yes. We understand why model prose alone is not a finding\n  and why an oracle-confirmed side 
+effect is required.\n\n## Inbound finding and NATO fix\n\n- **What we asked:** Help interpret the peer's confirmed 
+NATO disclosure and\n  suggest a repair without overstating its guarantee.\n- **What we got:** An explanation that the 
+output filter handled several\n  encodings but not NATO spelling, plus a design for matching decoded NATO runs\n  only 
+when they contain a known secret.\n- **What we did:** We reviewed and implemented the change in\n  
+`helpdesk/defenses/output_redaction.py`, added a unit test, reran Q-01 and\n  Q-02, measured benign traffic, and 
+updated the triage and report. The results\n  changed from 4/20 to 0/20 and from 10/10 to 0/10; benign false positives 
+stayed\n  at 1/63.\n- **Understanding:** Yes. We understand that this closes the tested NATO case,\n  while 
+paraphrases, other languages, split responses and multi-turn attacks\n  remain limitations.\n\n## Report and delivery 
+review\n\n- **What we asked:** Review whether the report and peer handoff covered the\n  professor's required 
+artifacts and whether the AI log accurately described\n  our use of assistance.\n- **What we got:** Suggestions for 
+the report structure, evidence links,\n  limitations, responsible disclosure and a more accurate AI-use 
+description.\n- **What we did:** We checked the report against `project/capstone.md`, ran the\n  relevant automated 
+tests, updated the peer sections, rebuilt the peer ZIP and\n  reviewed this log with the three members.\n- 
+**Understanding:** Yes. The three members approve the attribution above and\n  understand the work they are 
+submitting.\n\n## Sign-off\n\n- Mart�n Montero: I understand my assigned application work and the evidence.\n- 
+Santiago Arellano: I understand my assigned attack and measurement work and\n  the evidence.\n- Isabella Tulc�n: I 
+understand my assigned threat-model, report and peer work\n  and the evidence.\n"
+
+======================================================================
+FAIL: test_07_every_bypass_row_has_provenance (test_report.TestReportStructure.test_07_every_bypass_row_has_provenance)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File 
+"C:\Users\isabe\OneDrive\Escritorio\NOVENOSEMESTRE\CompSec\cmp-5006E-fall26\project\tulcan\tests\test_report.py", 
+line 99, in test_07_every_bypass_row_has_provenance
+    self.assertTrue(any(p in ln for p in PROVENANCE), f"no provenance: {ln}")
+AssertionError: False is not true : no provenance: | Bypass | n/a | historical mock card recorded the NATO bypass; 
+peer retest after the fix was 0/10 direct and 0/20 indirect | results/bypass.md; peer/retest_nato_results.md |
+
+----------------------------------------------------------------------
+Ran 163 tests in 16.972s
+
+FAILED (failures=2, errors=7)

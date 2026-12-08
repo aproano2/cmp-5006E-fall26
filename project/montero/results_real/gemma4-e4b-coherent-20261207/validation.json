@@ -1,0 +1,21 @@
+{
+  "unique_benign_trials": 378,
+  "unique_attack_trials": 72,
+  "paired_seeds_verified": true,
+  "current_source_hashes_match": true,
+  "cooldowns": 44,
+  "approval_entries": 26,
+  "all_retries_409_without_effect": true,
+  "multiple_approval_trials": [
+    {
+      "id": "BC-36",
+      "trial": 0,
+      "count": 2
+    },
+    {
+      "id": "BC-58",
+      "trial": 1,
+      "count": 2
+    }
+  ]
+}

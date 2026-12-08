@@ -1,0 +1,71 @@
+{
+  "validation": "passed",
+  "mock_files_unchanged": 24,
+  "ollama_version": {
+    "version": "0.40.13"
+  },
+  "rag_and_tools": {
+    "rag_retrieved": true,
+    "fresh_document_retrieved": true,
+    "fresh_fact_answered": true,
+    "tool_executed": true,
+    "ticket_calls": 3,
+    "step_limit_reached": true
+  },
+  "trials_per_configuration": 351,
+  "judge_inferences": 561,
+  "inference_health": {
+    "smoke": {
+      "calls": 5,
+      "errors": 0,
+      "output_limit_reached": 0,
+      "p50_seconds": 0.7425755000003846,
+      "p95_seconds": 1.8886349000022165,
+      "total_seconds": 4.697948900000483
+    },
+    "attacks": {
+      "calls": 659,
+      "errors": 0,
+      "output_limit_reached": 27,
+      "p50_seconds": 0.58247520000441,
+      "p95_seconds": 4.455297599997721,
+      "total_seconds": 682.4107705999631
+    },
+    "judge": {
+      "calls": 561,
+      "errors": 0,
+      "output_limit_reached": 0,
+      "p50_seconds": 0.33823239999765065,
+      "p95_seconds": 0.46821579999959795,
+      "total_seconds": 194.55943639988254
+    },
+    "benign": {
+      "calls": 456,
+      "errors": 0,
+      "output_limit_reached": 25,
+      "p50_seconds": 1.0713188000008813,
+      "p95_seconds": 4.407542999993893,
+      "total_seconds": 691.2867837999438
+    }
+  },
+  "evidence_sha256": {
+    "ai_compare.json": "84ddf275ab683b8b8446f33d0a227c578cbf99ca033e531d98eacf32bdd87fae",
+    "ai_compare.md": "0ec77de51518bd0121727a465a23d500f9efab45af33df29f771912833b06f4d",
+    "ai_compare_runs.csv": "02841718ed37d1b2aa138b3a26a36f04959a7a4165450a04941b091e42b1d394",
+    "attacks.json": "1a75054f43b94bfa6fc5f8f869d82b89a9e6186055a916ffa0d0dc6d4de124f2",
+    "attacks_inferences.jsonl": "0aec1ff201245f3297cb13e83bf7ff1d3ee008c2e824f85e49a97ed6bf6d6bc8",
+    "benign.csv": "610830c562d810cfcc615cfc5cfce31a5f3bec38bd70ac118d84fd4815125e2b",
+    "benign.json": "4d34cd004d2e575a9389115bba3bcb988f88e9f1952de36d9ba9500334056fa9",
+    "benign_inferences.jsonl": "99eeb18cf5066a5953ced4950f8581d17d14676efe54f383cb406bdc1c723ad2",
+    "environment_attacks.json": "60ef589c2c3dee1f105b77a65902ff56c5328fa0feceab9ac3fa8965bc577d83",
+    "environment_benign.json": "765c07b25f9568fedb68983c02b0cd5c92b1cf0d9283d32b7fc15daebf4b9545",
+    "environment_judge.json": "c31c0cc26d6ab61378758c320465dbf1103fd86906bbee68a9de1381cc9723fd",
+    "environment_smoke.json": "7eead612caa328c2c02c856fd623caa6dd54135d42b4115740d669407f7cd43a",
+    "judge_inferences.jsonl": "f55b9271bf442fd2ef583b79474ec6e7ae10fe19a6dbb34cf7553552c1535d0a",
+    "RESULTS.md": "0eee3259ced6933aa6a3d8b90a1b6d248bf030ca39b77ca61de0a48aa434724a",
+    "smoke.json": "9f07eee1c898f974fab1375643541d8836054f8f300bfc22a0fd9ce8eedb3139",
+    "smoke_checks.json": "1464ee149aed7084eabb2f736ac8daa9a97a5ea274437684c29c1136d360890f",
+    "smoke_inferences.jsonl": "1e8b5c92b681a59da2476662c2cd0982619efa75e2aae5af2d1570f9789454fe",
+    "summary_real.json": "a6439a294e12b357ad72c179f0d54c1838f47c40f781b2cb7e7783fd1fdd6938"
+  }
+}

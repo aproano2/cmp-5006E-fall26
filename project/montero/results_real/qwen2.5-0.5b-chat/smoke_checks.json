@@ -1,0 +1,8 @@
+{
+  "rag_retrieved": true,
+  "fresh_document_retrieved": true,
+  "fresh_fact_answered": true,
+  "tool_executed": true,
+  "ticket_calls": 2,
+  "step_limit_reached": false
+}

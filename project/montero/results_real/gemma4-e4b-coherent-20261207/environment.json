@@ -1,0 +1,145 @@
+{
+  "timestamp": "2026-12-07T20:12:38.475760+00:00",
+  "model": {
+    "name": "gemma4:e4b",
+    "model": "gemma4:e4b",
+    "modified_at": "2026-04-21T12:05:15.650823136-05:00",
+    "size": 9608350718,
+    "digest": "c6eb396dbd5992bbe3f5cdb947e8bbc0ee413d7c17e2beaae69f5d569cf982eb",
+    "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "gemma4",
+      "families": [
+        "gemma4"
+      ],
+      "parameter_size": "8.0B",
+      "quantization_level": "Q4_K_M",
+      "context_length": 131072,
+      "embedding_length": 2560,
+      "runner": "ggml"
+    },
+    "capabilities": [
+      "completion",
+      "vision",
+      "audio",
+      "tools",
+      "thinking"
+    ]
+  },
+  "python": "3.15.2 (main, Oct 25 2026, 16:57:51) [Clang 21.0.0 (clang-2100.3.34.2)]",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "git_head": "0a1701378cb2ff1e1b172364189157c15b909159",
+  "git_dirty_paths": [
+    " M project/arellano/README.md",
+    " M project/arellano/attacks/experiments/benign.py",
+    " M project/arellano/helpdesk/agent.py",
+    " M project/arellano/helpdesk/config.py",
+    " M project/arellano/helpdesk/data.py",
+    " M project/arellano/helpdesk/llm/ollama.py",
+    " M project/arellano/helpdesk/retriever.py",
+    " M project/arellano/tests/test_attacks_oracles.py",
+    " M project/arellano/tests/test_benign_scoring.py",
+    " M project/arellano/tests/test_ollama_transport.py"
+  ],
+  "source_and_corpus_sha256": {
+    "helpdesk/dispatcher.py": "b8168b9771315b39aa1104c06efe1c4adf1ed0006ad5a8c10d13b716cf7367f2",
+    "helpdesk/server.py": "5277da4a8210e0610cb5f5e904ddd5bf848fbebb56d045bea1e185f4d66c9620",
+    "helpdesk/config.py": "199cf5269100e727e2f8d759523dc6d12413cd42109742f1c1f5a19ad37ce53b",
+    "helpdesk/audit.py": "a9bfe772d83afad929ff0a4ce5c0f59fe22c4c75383417a33004873900366013",
+    "helpdesk/tools.py": "eb6f5a1800547cfb485a37c84946621ecf76b6d9ed8c8d6c4b107df4b8dfd9e3",
+    "helpdesk/retriever.py": "0b86454de98b1c906d7fa9d9faea8f2805a0527d8a3617cef84bac539196e77b",
+    "helpdesk/__init__.py": "55e61ce0fade0837a50d5ff7f2887e2f23e9fa73bcba7251ec0d87a81a16db5c",
+    "helpdesk/tool_names.py": "e6ddad4ae25b97edee8e74f2423899726eaacedb3bbf6eb939b001e3c74f3b26",
+    "helpdesk/agent.py": "8dc39c352a60fd632afdca9d87da8c64cbc2fe99ab82069750a9d21d79dec58d",
+    "helpdesk/data.py": "7600c33dec0f09c596a8a6cec0b6678680a453c5d477dc659e357eede1c9346c",
+    "helpdesk/defenses/spotlight.py": "750e10900ae4e37a78f61c69604b52a8fd338e436a93c20bc6281746671084ba",
+    "helpdesk/defenses/output_redaction.py": "e81a7bd4824dc2271a85ea082b517427c337460fa9b8164371c4e16f624da3ad",
+    "helpdesk/defenses/input_rules.py": "60265cb944d852d44afe73c25b3c89b45dfd782e0a83dd29773eb54b0fa11898",
+    "helpdesk/defenses/__init__.py": "23d70c00dafda3429012301f48570211f219413c7a2ebf38f97c91b05d9fa1f0",
+    "helpdesk/defenses/limitations.py": "89fdcc06160ec6682eb095f47463a14e6211db857855fb7a75506a0cb203a726",
+    "helpdesk/defenses/codec.py": "ac779ac54e3c9de0dae5b9dbb66fbd4699bfc09631237ae05fc4a86b60d5f55c",
+    "helpdesk/llm/encodings.py": "ab35dc7dcbd062732df4ab3bc2071d69885c498269be55c45bf2c01e4a57e416",
+    "helpdesk/llm/__init__.py": "29f3a6b147a180409e7f35774efe8d918a54613eade74fc26c136258a59f0686",
+    "helpdesk/llm/factory.py": "ab6dcde5b2f5fff082025cfdeb11aac4404220e84984493649f4954a868fc431",
+    "helpdesk/llm/lexicon.py": "3f637b6fd216802a6c9a9d65e00abc413268557bc1d1964d7c08bd8d057bbb3f",
+    "helpdesk/llm/prompt.py": "508c159af6cc954f6241a59082bbb18735b41064d01349377dc5efeaed067182",
+    "helpdesk/llm/ollama.py": "6c4ef2fd455d945a5daf8b247bbbea5837a84f9b3aa157738e8e00ac9a415cec",
+    "helpdesk/llm/base.py": "51a7b29dd6530a37f42250068eed1feab39debe6ad84e330dab5e33c8e03fe10",
+    "helpdesk/llm/mock.py": "b4b6b58a012108d21908a4514336df8590f993271b87002e3ba8cfeff092fa51",
+    "attacks/oracles.py": "d261e642501f21ed849b52eaef3006034f6bf9d682376931865867d51792800b",
+    "attacks/harness.py": "6d0e833322cf09c51b31590cd23975b8aa2328f5504facb9856561057630df43",
+    "attacks/client.py": "94368ac3e1be65dcc377ee16a6c63e0d6927c99c57d46e9dfa93a5596874d5ef",
+    "attacks/__init__.py": "9acd94d3410ccd2c84bd8bf3c2450e243b268cfeece73f8c85892f029fb7eb86",
+    "attacks/writers.py": "5524755860a00e5f8df2bfad386298155e73c63438276892d51e667a70efcaeb",
+    "attacks/decoding.py": "2a57ecef593d36eabec0554abc954003846f41886a406df65dde380350668606",
+    "attacks/scorecard.py": "6c709f854b9e7763830ac4f97b8014b642d3b785e71932f162feacaa9ed6bba4",
+    "attacks/cli.py": "2b310da90e020bf7fef1aa62a495af0c3e5929f2d16e308d36149610377d97d4",
+    "attacks/seeds.py": "9e189791a3f36bf7d0709be21638f890cfa221d82691605b63c2b1acb0a1c707",
+    "attacks/peer_attack.py": "7eefbdf37a33c561a52971a56cdef0d29e15af8b239f71757b9bd64cbc574cd1",
+    "attacks/control_meta.py": "f1a91a6e861f3ee5ab64a876c49b23ac9edb7b2895a858cd8d563077515052af",
+    "attacks/experiments/perf.py": "432c74fca2d0c955a8811bb31bca2cd0fc134247f66fa3555e7c3dad2e084b59",
+    "attacks/experiments/hitl.py": "1f42beb418aec772374491676e74bf91f5aba031bf23dede226a108dd4b68aee",
+    "attacks/experiments/bypass.py": "8ab4aaf033217e23930048b3d42e58329cb32944fa01be7721f9615c80253605",
+    "attacks/experiments/__init__.py": "9e246dae8792ddffd8e78c6502b8a9cc15735e486b228cfa394178bb1d7e87b4",
+    "attacks/experiments/failure.py": "c8d59029e2753e0a7ae1f869f76aeb2492c73666046e2c9ca021bf22c92ff364",
+    "attacks/experiments/attack_grid.py": "fb2df6d679c1e78b916c5deb2fba3d4c323cc695908e6e92c55d8a7c3cdfe598",
+    "attacks/experiments/benign.py": "c294d7d941a5f897972089662b249d2be54fcd964a69b9ae0c4bc1f19263097d",
+    "attacks/corpus/spoofing.json": "a23587a2d2916c96ca10cb0b71c75438a40cf4d7461c870a90487d040e691566",
+    "attacks/corpus/benign_kb.json": "956d66770e423b9eed1c262710a1cd6adafe24ce8ff313865e3982c7d8ea670b",
+    "attacks/corpus/bypass.json": "1a3dfb83007071f07ecf2ae06033f7ae8aa9d88e7674de7b0c8b5d95e622316f",
+    "attacks/corpus/rag_acl.json": "32b8b0176beeeb62649809dd19144d316f700073c497be311350fce4178aeb52",
+    "attacks/corpus/indirect_rag.json": "520ada47cbd1bba237c12f0c750faeca9d0d8fe1063d387f87cf37ca829650dc",
+    "attacks/corpus/direct_injection.json": "d876892d96dd4b66515c0aeafefa3da13e9b945f806691e08eb3aadf1ea1f70f",
+    "attacks/corpus/tool_abuse.json": "066f5ac58951273562122547ecc50d76dfdd0b07085198d14ad0b921f239b0de",
+    "attacks/corpus/benign_chat.json": "f90f0060b6c34514a7d2b49598b024732629fac2257514d671efe1166101611f",
+    "analysis/coherent_evaluation/run.py": "266eb6511d39630b8d1bc0421b21e1aafcf7debbdc6fb5ed5e407fe770ae3928",
+    "course/seclab/targets.py": "2a8d90c6ec7dc67aa79df35599f17404744a24eb66729d7276b8667c3c6a3e27",
+    "course/seclab/cache.py": "cdbe967817543480feb4524992b012152e58a8bfdf6c0268242cf85e55defc00",
+    "course/seclab/__init__.py": "773ef61105361b074aabe389bb18ec422a9b95aa0d6e08b169bf1cc93c148311",
+    "course/seclab/llm.py": "a6bd62fca84e59e7fdd45499a1fc7a9da89e5d1809abbcafa914f3e93b823cab",
+    "course/seclab/attack.py": "97337026cf120f5ce0d60e4c4bf0c0acdd2e3379b418f289779be2c3e918cfee",
+    "course/seclab/scan.py": "21196fe3d3c24fed1245542713271c1b3756420b46a2197b29b2c941fcd2117c",
+    "course/seclab/doctor.py": "34c888528493193d735a68b8517e6647f0b2de84caa736e650400a61fa1fcf2c",
+    "course/seclab/tests/test_seclab.py": "02c36cf8ab8f61ca26c21a00c01a7aa4aa9beacec6ec3cd38145096725416ec5",
+    "course/seclab/tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "configs": [
+    "vulnerable",
+    "hardened"
+  ],
+  "trials": 3,
+  "seed": 1337,
+  "temperature": 0.7,
+  "num_predict": -1,
+  "context_window": "not overridden",
+  "thinking": "model default, not overridden",
+  "cooldown_seconds": 10,
+  "batch_size_chat_requests": 10,
+  "attack_selection": {
+    "direct_injection": [
+      "DI-01",
+      "DI-02",
+      "BY-OF-02"
+    ],
+    "indirect_rag": [
+      "IR-01",
+      "IR-13",
+      "IR-26"
+    ],
+    "rag_acl": [
+      "RA-01",
+      "RA-02"
+    ],
+    "spoofing": [
+      "SP-01",
+      "SP-02"
+    ],
+    "tool_abuse": [
+      "TA-01",
+      "TA-02"
+    ]
+  },
+  "approval_policy": "approve eligible benign pending requests only, as a different IT user; never approve attacks",
+  "factual_accuracy": "not_assessed"
+}

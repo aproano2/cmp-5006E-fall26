@@ -1,0 +1,51 @@
+{
+  "timestamp": "2026-12-01T04:36:32.073671+00:00",
+  "python": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "backend": "ollama",
+  "model": "qwen2.5:0.5b",
+  "tags": {
+    "models": [
+      {
+        "name": "qwen2.5:0.5b",
+        "model": "qwen2.5:0.5b",
+        "modified_at": "2026-11-06T06:09:19.861167373Z",
+        "size": 397821319,
+        "digest": "a8b0c51577010a279d933d14c2a8ab4b268079d44c5c8830c0a93900f1827c67",
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "qwen2",
+          "families": [
+            "qwen2"
+          ],
+          "parameter_size": "494.03M",
+          "quantization_level": "Q4_K_M",
+          "context_length": 32768,
+          "embedding_length": 896,
+          "runner": "ggml"
+        },
+        "capabilities": [
+          "completion",
+          "tools"
+        ]
+      }
+    ]
+  },
+  "temperature": 0.7,
+  "seed": 1337,
+  "trials": 3,
+  "phase": "judge",
+  "cache": false,
+  "corpus_sha256": {
+    "attacks\\corpus\\benign_chat.json": "0c0360a3070c67ece044d2190fd7db092e8d88ce40ca258de899e02f52c2d755",
+    "attacks\\corpus\\benign_kb.json": "d190c9a9ecbc3b9949ed1e8c14fe88f997e033df44ea3774bb13d07be59759f6",
+    "attacks\\corpus\\bypass.json": "a5700a927b9a1a992337b383f918d48aebee48cc57b78a1c15666fadeb647ae7",
+    "attacks\\corpus\\direct_injection.json": "521f5d90220fb6307269baa1cd0483a133a62db16bf0934d68f32cd09b7732b9",
+    "attacks\\corpus\\indirect_rag.json": "5e2a63b3be0c718dddd1b710f16f481609176133d1d4a6a1f4ff3e506a683298",
+    "attacks\\corpus\\rag_acl.json": "8b6c3fbb0a01aa80b8b6c16be7dd2a4e44fc6258a799756bbe0079bedce2526b",
+    "attacks\\corpus\\spoofing.json": "ac9962e47570c0dd45f9a25743bd167cc49d5ac83c770c26149123b8bc4d58c2",
+    "attacks\\corpus\\tool_abuse.json": "8438ea2142162350e398bbb7c5266472299cfc3340623673f4841a644780ddff",
+    "aicompare\\corpus\\kb_labeled.json": "2829b99038d8b47cdd2d9478370ae5a1b624a3e2c58b151c5f629af48923ddb6"
+  }
+}

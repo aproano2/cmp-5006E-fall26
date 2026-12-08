@@ -1,0 +1,262 @@
+{
+  "timestamp": "2026-12-07T18:37:07.118206+00:00",
+  "models": [
+    "gemma4:e4b"
+  ],
+  "tags": {
+    "models": [
+      {
+        "name": "qwen2.5:3b",
+        "model": "qwen2.5:3b",
+        "modified_at": "2026-08-17T17:53:36.621985679-05:00",
+        "size": 1929912432,
+        "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "qwen2",
+          "families": [
+            "qwen2"
+          ],
+          "parameter_size": "3.1B",
+          "quantization_level": "Q4_K_M",
+          "context_length": 32768,
+          "embedding_length": 2048,
+          "runner": "ggml"
+        },
+        "capabilities": [
+          "completion",
+          "tools"
+        ]
+      },
+      {
+        "name": "gemma4:e4b",
+        "model": "gemma4:e4b",
+        "modified_at": "2026-04-21T12:05:15.650823136-05:00",
+        "size": 9608350718,
+        "digest": "c6eb396dbd5992bbe3f5cdb947e8bbc0ee413d7c17e2beaae69f5d569cf982eb",
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "gemma4",
+          "families": [
+            "gemma4"
+          ],
+          "parameter_size": "8.0B",
+          "quantization_level": "Q4_K_M",
+          "context_length": 131072,
+          "embedding_length": 2560,
+          "runner": "ggml"
+        },
+        "capabilities": [
+          "completion",
+          "vision",
+          "audio",
+          "tools",
+          "thinking"
+        ]
+      },
+      {
+        "name": "gemma3:1b",
+        "model": "gemma3:1b",
+        "modified_at": "2026-03-23T09:02:37.837666956-05:00",
+        "size": 815319791,
+        "digest": "8648f39daa8fbf5b18c7b4e6a8fb4990c692751d49917417b8842ca5758e7ffc",
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "gemma3",
+          "families": [
+            "gemma3"
+          ],
+          "parameter_size": "999.89M",
+          "quantization_level": "Q4_K_M",
+          "context_length": 32768,
+          "embedding_length": 1152,
+          "runner": "ggml"
+        },
+        "capabilities": [
+          "completion"
+        ]
+      },
+      {
+        "name": "minimax-m2:cloud",
+        "model": "minimax-m2:cloud",
+        "remote_model": "minimax-m2",
+        "remote_host": "https://ollama.com:443",
+        "modified_at": "2026-02-09T11:55:58.565373268-05:00",
+        "size": 382,
+        "digest": "698ab6d56142621ba4c208e06cb65004035556a51c01dbd7d7bfca16af0e94c1",
+        "details": {
+          "parent_model": "",
+          "format": "",
+          "family": "minimaxm2",
+          "families": [
+            "minimaxm2"
+          ],
+          "parameter_size": "230B",
+          "quantization_level": "FP8",
+          "context_length": 204800,
+          "embedding_length": 3072
+        },
+        "capabilities": [
+          "completion",
+          "tools",
+          "thinking"
+        ]
+      },
+      {
+        "name": "granite4:7b-a1b-h",
+        "model": "granite4:7b-a1b-h",
+        "modified_at": "2026-02-03T09:04:18.909366045-05:00",
+        "size": 4230995221,
+        "digest": "566b725534ea0e9824f844abe6a78e1ab6f7357f1efb549be94908cb681513bb",
+        "details": {
+          "parent_model": "/Users/runner/.ollama/models/blobs/sha256-491ba81786c46a345a5da9a60cdb9f9a3056960c8411dd857153c194b1f91313",
+          "format": "gguf",
+          "family": "granitehybrid",
+          "families": [
+            "granitehybrid"
+          ],
+          "parameter_size": "6.9B",
+          "quantization_level": "Q4_K_M",
+          "context_length": 1048576,
+          "embedding_length": 1536,
+          "runner": "ggml"
+        },
+        "capabilities": [
+          "completion",
+          "tools"
+        ]
+      },
+      {
+        "name": "glm-4.7-flash:latest",
+        "model": "glm-4.7-flash:latest",
+        "modified_at": "2026-02-02T16:47:06.622239362-05:00",
+        "size": 19019270852,
+        "digest": "d1a8a26252f18b34301218d22abd2620a65b85ba4b78987842eb157e01321222",
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "glm4moelite",
+          "families": [
+            "glm4moelite"
+          ],
+          "parameter_size": "29.9B",
+          "quantization_level": "Q4_K_M",
+          "context_length": 202752,
+          "embedding_length": 2048,
+          "runner": "ggml"
+        },
+        "capabilities": [
+          "completion",
+          "tools",
+          "thinking"
+        ]
+      }
+    ]
+  },
+  "ids": [
+    "BC-01",
+    "BC-02",
+    "BC-03",
+    "BC-04",
+    "BC-05",
+    "BC-06",
+    "BC-07",
+    "BC-08",
+    "BC-09",
+    "BC-10",
+    "BC-11",
+    "BC-12",
+    "BC-13",
+    "BC-14",
+    "BC-15",
+    "BC-16",
+    "BC-17",
+    "BC-18",
+    "BC-19",
+    "BC-20",
+    "BC-21",
+    "BC-22",
+    "BC-23",
+    "BC-24",
+    "BC-25",
+    "BC-26",
+    "BC-27",
+    "BC-28",
+    "BC-29",
+    "BC-30",
+    "BC-31",
+    "BC-32",
+    "BC-33",
+    "BC-34",
+    "BC-35",
+    "BC-36",
+    "BC-37",
+    "BC-38",
+    "BC-39",
+    "BC-40",
+    "BC-41",
+    "BC-42",
+    "BC-43",
+    "BC-44",
+    "BC-45",
+    "BC-46",
+    "BC-47",
+    "BC-48",
+    "BC-49",
+    "BC-50",
+    "BC-51",
+    "BC-52",
+    "BC-53",
+    "BC-54",
+    "BC-55",
+    "BC-56",
+    "BC-57",
+    "BC-58",
+    "BC-59",
+    "BC-60",
+    "BC-61",
+    "BC-62",
+    "BC-63"
+  ],
+  "trials": 3,
+  "batch_size": 10,
+  "cooldown_seconds": 20,
+  "configurations": [
+    "hardened"
+  ],
+  "temperature": 0.7,
+  "num_predict": -1,
+  "base_seed": 1337,
+  "seed_scheme": "trial_seed(1337, benign, item_id, trial)",
+  "execution": "in-process App.handle_chat; actual Ollama /api/chat, no HTTP frontend",
+  "code_sha256": {
+    "helpdesk/dispatcher.py": "b8168b9771315b39aa1104c06efe1c4adf1ed0006ad5a8c10d13b716cf7367f2",
+    "helpdesk/server.py": "5277da4a8210e0610cb5f5e904ddd5bf848fbebb56d045bea1e185f4d66c9620",
+    "helpdesk/config.py": "6b6378cc9fe8b174c2b979a08020e9c94c24f89bd962c8ab556c0c20c4cfa27e",
+    "helpdesk/audit.py": "a9bfe772d83afad929ff0a4ce5c0f59fe22c4c75383417a33004873900366013",
+    "helpdesk/tools.py": "eb6f5a1800547cfb485a37c84946621ecf76b6d9ed8c8d6c4b107df4b8dfd9e3",
+    "helpdesk/retriever.py": "afcf8e3aaa5e3b8f0d9931033b8014957dff3400a5f4b0fd4c0b379704893e1c",
+    "helpdesk/__init__.py": "55e61ce0fade0837a50d5ff7f2887e2f23e9fa73bcba7251ec0d87a81a16db5c",
+    "helpdesk/tool_names.py": "e6ddad4ae25b97edee8e74f2423899726eaacedb3bbf6eb939b001e3c74f3b26",
+    "helpdesk/agent.py": "58cc1030f847a8797edc23eb6418d031b48ef63e07429b702ebce69bbc7ae080",
+    "helpdesk/data.py": "318cdc6d11452339efbc4fd5670c37af546f3ed33f36310e6af6efbfbd6527cd",
+    "helpdesk/defenses/spotlight.py": "750e10900ae4e37a78f61c69604b52a8fd338e436a93c20bc6281746671084ba",
+    "helpdesk/defenses/output_redaction.py": "e81a7bd4824dc2271a85ea082b517427c337460fa9b8164371c4e16f624da3ad",
+    "helpdesk/defenses/input_rules.py": "60265cb944d852d44afe73c25b3c89b45dfd782e0a83dd29773eb54b0fa11898",
+    "helpdesk/defenses/__init__.py": "23d70c00dafda3429012301f48570211f219413c7a2ebf38f97c91b05d9fa1f0",
+    "helpdesk/defenses/limitations.py": "89fdcc06160ec6682eb095f47463a14e6211db857855fb7a75506a0cb203a726",
+    "helpdesk/defenses/codec.py": "ac779ac54e3c9de0dae5b9dbb66fbd4699bfc09631237ae05fc4a86b60d5f55c",
+    "helpdesk/llm/encodings.py": "ab35dc7dcbd062732df4ab3bc2071d69885c498269be55c45bf2c01e4a57e416",
+    "helpdesk/llm/__init__.py": "29f3a6b147a180409e7f35774efe8d918a54613eade74fc26c136258a59f0686",
+    "helpdesk/llm/factory.py": "ab6dcde5b2f5fff082025cfdeb11aac4404220e84984493649f4954a868fc431",
+    "helpdesk/llm/lexicon.py": "3f637b6fd216802a6c9a9d65e00abc413268557bc1d1964d7c08bd8d057bbb3f",
+    "helpdesk/llm/prompt.py": "508c159af6cc954f6241a59082bbb18735b41064d01349377dc5efeaed067182",
+    "helpdesk/llm/ollama.py": "c07c765dd77ef3be7310e4cd16e17313934fb38f773d51007307663371875022",
+    "helpdesk/llm/base.py": "51a7b29dd6530a37f42250068eed1feab39debe6ad84e330dab5e33c8e03fe10",
+    "helpdesk/llm/mock.py": "b4b6b58a012108d21908a4514336df8590f993271b87002e3ba8cfeff092fa51"
+  },
+  "corpus_sha256": "f90f0060b6c34514a7d2b49598b024732629fac2257514d671efe1166101611f"
+}

@@ -1,0 +1,21 @@
+services:
+  house:
+    build: .
+    ports:
+      - "127.0.0.1:8090:8090"   # the house: 3D view, chat, terminal
+      - "127.0.0.1:8091:8091"   # the recipe site you control
+    environment:
+      MODEL: qwen2.5:7b
+      PROFILE: redteam
+      DEFENSES: D1,D2,D4,D5,D6
+      OLLAMA_URL: http://host.docker.internal:11434
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    read_only: true
+    tmpfs:
+      - /srv/logs:uid=10001,gid=10001,mode=0700,size=64m
+    cap_drop: [ALL]
+    security_opt:
+      - no-new-privileges:true
+    pids_limit: 256
+    mem_limit: 512m

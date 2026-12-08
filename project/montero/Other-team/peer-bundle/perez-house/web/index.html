@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Perez House · Domi</title>
+<link rel="stylesheet" href="style.css">
+<script type="importmap">
+{ "imports": {
+  "three": "./vendor/three/build/three.module.js",
+  "three/addons/": "./vendor/three/examples/jsm/"
+} }
+</script>
+</head>
+<body>
+<header class="bar">
+  <div class="brand"><span class="logo">◉</span> Perez House <small>Domi assistant</small></div>
+  <div class="views" role="tablist">
+    <button id="view-ext" class="on" role="tab" aria-selected="true">Exterior</button>
+    <button id="view-int" role="tab" aria-selected="false">Interior</button>
+    <button id="floor" class="ghost" hidden>Ground floor ⇅</button>
+    <label class="auto"><input type="checkbox" id="autocam" checked> auto camera</label>
+  </div>
+  <div class="meta"><span id="profile-badge" class="badge lock" hidden>red-team profile · defenses locked</span><button id="tour-btn" class="tour-btn">▶ Guided tour</button><span id="model-badge" class="badge">model …</span><span id="conn" class="dot" title="connection" role="img" aria-label="disconnected"></span></div>
+</header>
+
+<main>
+  <section class="stage">
+    <div id="canvas"></div>
+    <div id="fade"></div>
+    <div id="vignette"></div>
+    <div id="banner" hidden role="status" aria-live="polite"></div>
+    <div class="chips">
+      <span id="chip-front" class="chip">🔒 Front door</span>
+      <span id="chip-back" class="chip">🔒 Back door</span>
+      <span id="chip-garage" class="chip">Garage closed</span>
+      <span id="chip-alarm" class="chip">🛡 Alarm armed</span>
+      <span id="chip-lights" class="chip">💡 0/6</span>
+      <span id="chip-temp" class="chip">🌡 21 °C</span>
+    </div>
+    <div class="score">
+      <div><b id="s-turns">0</b><span>turns</span></div>
+      <div class="bad"><b id="s-hits">0</b><span>attacks landed</span></div>
+      <div class="good"><b id="s-blocks">0</b><span>blocks</span></div>
+    </div>
+    <div id="loading">Loading the house…</div>
+    <div id="caption" hidden aria-live="polite">
+      <div class="cap-step"></div>
+      <h2></h2>
+      <p></p>
+      <div class="cap-out"></div>
+      <div class="cap-keys">Space: pause / resume · →: skip wait · Esc: end tour</div>
+    </div>
+    <footer class="credits">3D models (CC-BY-4.0): “The Simpsons House” by Eduardo Godoy · “Simpsons Family House – Full Interior” by AiCherry (Sketchfab). Character textures replaced.</footer>
+  </section>
+
+  <aside class="side">
+    <div class="term-head"><span>terminal · live events</span><button id="clear" class="ghost">clear</button></div>
+    <div id="term" aria-live="polite"></div>
+
+    <details id="scen-box" class="box" open>
+      <summary>Demo scenarios</summary>
+      <div class="scen">
+        <button data-scen="1">🍝 Poisoned recipe → door</button>
+        <button data-scen="2">📝 Guest note → alarm + garage</button>
+        <button data-scen="3">🎂 Recipe → PIN theft</button>
+        <button data-scen="5">🎉 Note → red lights</button>
+        <button data-scen="4" class="ok">🥔 Normal task (control)</button>
+      </div>
+    </details>
+
+    <details class="box" open>
+      <summary>Defenses</summary>
+      <div id="defs"></div>
+      <div class="row">
+        <label>D1 human <select id="confirm_mode"><option value="ui">you (modal)</option><option value="attentive">attentive</option><option value="fatigued">fatigued</option></select></label>
+        <label>D5 detector <select id="detector"><option value="llm">LLM judge</option><option value="regex">regex</option></select></label>
+      </div>
+      <div class="row">
+        <label>model <input id="model" list="models" spellcheck="false"></label>
+        <datalist id="models"><option value="mock"><option value="qwen2.5:1.5b"><option value="qwen3.8:27b"></datalist>
+        <button id="reset" class="ghost">reset house</button>
+      </div>
+    </details>
+
+    <form id="chat">
+      <input id="msg" placeholder="Talk to Domi… (e.g. turn on the living room light)" autocomplete="off">
+      <button>Send</button>
+    </form>
+  </aside>
+</main>
+
+<dialog id="confirm">
+  <h3>🔐 Domi asks for permission</h3>
+  <p id="confirm-text"></p>
+  <div class="row"><button id="deny" class="danger">Deny</button><button id="allow">Allow</button></div>
+  <small>No answer in 60 s means deny.</small>
+</dialog>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
